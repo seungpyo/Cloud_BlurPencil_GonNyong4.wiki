@@ -29,7 +29,7 @@ n개의 bounding box가 있을 때, i번째 bounding box에 대하여(i = 0, 1, 
 
 ### 로고 인식 결과 시각화
 bonunding box 또는 로고 모자이크 결과를 시각화한 이미지를 리턴합니다.
-> 서비스 로직과는 무관하나, 인식 모델 테스트 및 디버깅 용으로 사용되는 API입니다.
+> 서비스 로직과는 무관하나, 인식 모델 테스트 및 디버깅 용으로 사용되는 API입니다.<br>
 > [시각화 API 테스트 예제 클라이언트](https://github.com/osamhack2020/Cloud_BlurPencil_GonNyong4/blob/master/logo_detection/test_clients/test_all.html)
 
 **[Request]**
